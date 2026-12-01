@@ -213,7 +213,6 @@ C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\Projeto B
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.genruntimeconfig.cache
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\ref\Projeto Bibliotec MVC tarde.dll
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.sourcelink.json
-C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\y2yjmemsbt-{0}-0asbakctu1-0asbakctu1.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\njxr29iosz-{0}-9bgtxo6ixt-9bgtxo6ixt.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\d7f0eov8ej-{0}-uz60jxd1fp-uz60jxd1fp.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\ft8zahocp5-{0}-b1xipyhs3o-b1xipyhs3o.gz
@@ -238,3 +237,8 @@ C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compresse
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\bshqdals3a-{0}-6d2fbgxhne-6d2fbgxhne.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\bin\Debug\net10.0\DotNetEnv.dll
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\bin\Debug\net10.0\Superpower.dll
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\y2yjmemsbt-{0}-f601x6biu6-f601x6biu6.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\0u38ymnuio-{0}-4c46bhnowa-4c46bhnowa.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\qy2e7xnhdc-{0}-ko3daj774z-ko3daj774z.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\2hbtvpr5ci-{0}-j7hahvgyzd-j7hahvgyzd.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\k3629ov4zw-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
