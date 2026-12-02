@@ -730,3 +730,4 @@ C:\Users\49090492828\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\refin
 C:\Users\49090492828\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.pdb
 C:\Users\49090492828\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\Projeto Bibliotec MVC tarde.genruntimeconfig.cache
 C:\Users\49090492828\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\ref\Projeto Bibliotec MVC tarde.dll
+C:\Users\49090492828\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\emebqzho89-{0}-59qmy2arsj-59qmy2arsj.gz

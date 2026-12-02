@@ -495,8 +495,8 @@ $RECYCLE.BIN/
 !.env.example
 
 # Arquivos gerados durante a compilação
-bin/
-obj/
+/bin
+/obj
 
 # Configurações locais do Visual Studio e VS Code
 .vs/
